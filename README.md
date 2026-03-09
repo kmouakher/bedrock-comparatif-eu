@@ -35,7 +35,7 @@ Le fichier [`bedrock-comparatif-eu.md`](bedrock-comparatif-eu.md) regroupe pour 
 | **Chatbot / assistant client** | Claude Haiku 4.5 | Excellent rapport qualité/prix ($1/$5), très rapide, 10K RPM cross-region |
 | **Génération de code** | Claude Sonnet 4.6 | Meilleur modèle code d'Anthropic, 5M TPM cross-region depuis Paris |
 | **Raisonnement complexe / agents** | Claude Opus 4.6 | Capacités de raisonnement avancées, 2M TPM cross-region |
-| **RAG / résumé de documents** | Claude Sonnet 4.5 | Bon équilibre performance/coût, contexte 1M tokens disponible |
+| **RAG / résumé de documents** | Claude Sonnet 4.5 ou Nova Lite | Bon équilibre performance/coût, contexte 1M tokens disponible |
 | **Traitement à très haut débit** | MiniMax M2.1 | 100M TPM on-demand en Irlande, $0.36/$1.44 |
 | **Budget minimal** | Amazon Nova Micro | $0.04/$0.14, le moins cher du catalogue |
 | **Tâches simples / classification** | Nova Micro | < $0.10 en input, suffisant pour du routing ou de la classification |
