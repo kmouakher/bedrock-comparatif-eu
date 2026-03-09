@@ -38,11 +38,11 @@ Le fichier [`bedrock-comparatif-eu.md`](bedrock-comparatif-eu.md) regroupe pour 
 | **RAG / résumé de documents** | Claude Sonnet 4.5 | Bon équilibre performance/coût, contexte 1M tokens disponible |
 | **Traitement à très haut débit** | MiniMax M2.1 | 100M TPM on-demand en Irlande, $0.36/$1.44 |
 | **Budget minimal** | Amazon Nova Micro | $0.04/$0.14, le moins cher du catalogue |
-| **Tâches simples / classification** | Gemma 3 4B ou Nova Micro | < $0.10 en input, suffisant pour du routing ou de la classification |
+| **Tâches simples / classification** | Nova Micro | < $0.10 en input, suffisant pour du routing ou de la classification |
 | **Vision / multimodal** | Claude Sonnet 4.6 ou Qwen3 VL | Sonnet pour la qualité, Qwen VL pour le coût ($0.62/$3.13) |
 | **Code review / refactoring** | Qwen3 Coder Next | Spécialisé code, $0.60/$1.44, bon rapport qualité/prix |
 | **Résidence des données en France** | Claude Sonnet 4.6 (cross-region Paris) | Seul fournisseur premium disponible depuis eu-west-3 |
-| **Modèle open-source / souveraineté** | Llama 4 Scout ou Mistral Magistral | Modèles ouverts, hébergés sur infra AWS EU |
+| **Modèle open-source ** | Llama 4 Scout ou Mistral Magistral | Modèles ouverts, hébergés sur infra AWS EU |
 
 > 💡 **Conseil** : Pour la production, privilégiez le **cross-region inference** qui offre des quotas RPM/TPM nettement supérieurs à l'on-demand, avec un routage automatique vers la région la plus disponible.
 
