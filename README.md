@@ -18,8 +18,8 @@ Le fichier [`bedrock-comparatif-eu.md`](bedrock-comparatif-eu.md) regroupe pour 
 ## Points clés
 
 - **40+ modèles** comparés sur 13 fournisseurs
-- **Irlande** : région EU la plus complète — tous les fournisseurs disponibles
-- **Paris** : catalogue restreint — principalement Anthropic Claude via cross-region
+- **Irlande** : tous les fournisseurs disponibles
+- **Paris** : catalogue restreint 
 - Synthèse comparative Irlande vs Paris incluse avec recommandations
 
 ## Sources
